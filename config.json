@@ -1,21 +1,50 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
+    "name": "백 합 플 러 스공인중개사사무소",
+    "ceo": "고연희",
     "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
-    "bizNo": "",
-    "address": "",
+    "phone": "042-489-0801",
+    "mobile": "010-7778-4720",
+    "regNo": "30170-2025-00044",
+    "bizNo": "579-14-02646",
+    "address": "대전시 서구 청사서로 41,백합상가 114호(월평동,백합아파트)",
     "kakao": "",
     "slogan": "",
     "callMobile": true,
     "logo": "",
-    "photo": ""
+    "photo": "사진.png"
   },
-  "area": "",
-  "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "area": "월평 둔산 탄방",
+  "color": "#f2b705",
+  "regions": [
+    {
+      "code": "30170",
+      "name": "대전 서구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "월평",
+      "code": "30170",
+      "dongs": [
+        "월평동"
+      ]
+    },
+    {
+      "name": "탄방·괴정·둔산·월평·도안",
+      "code": "30170",
+      "dongs": [
+        "탄방동",
+        "괴정동",
+        "둔산동",
+        "월평동",
+        "도안동"
+      ]
+    }
+  ],
+  "news": {
+    "extra": [
+      "둔산재건축"
+    ]
+  }
 }
